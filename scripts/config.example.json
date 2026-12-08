@@ -1,0 +1,14 @@
+{
+  "kaggle_username": "your-kaggle-username",
+  "dataset_slug": "your-kaggle-username/scanned-pdfs-ocr-input",
+  "kernel_slug": "your-kaggle-username/mineru-dual-t4-ocr",
+  "source_pdf_dir": "D:\\path\\to\\your\\pdfs",
+  "target_pdfs": [
+    {
+      "original": "Textbook_One.pdf",
+      "ascii": "01_textbook_one.pdf",
+      "title": "Textbook One"
+    }
+  ],
+  "test_ascii": "01_textbook_one.pdf"
+}

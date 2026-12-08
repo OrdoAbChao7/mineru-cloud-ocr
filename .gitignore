@@ -1,0 +1,16 @@
+*.pdf
+*.md
+!SKILL.md
+!README.md
+*.zip
+*.log
+config.json
+manifest.json
+dataset-metadata.json
+kernel-metadata.json
+output/
+staging/
+logs/
+access_token*
+kaggle.json
+__pycache__/
